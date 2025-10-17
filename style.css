@@ -1,0 +1,229 @@
+:root{
+    --box-shadow:0 1px 3px rgba(0 , 0, 0, 0.12),0 1px 2px rgba(0, 0,0 , 0.24);
+}
+
+
+*{
+
+    box-sizing: border-box;
+}
+body{
+    background-color:#432818;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    color:white;
+    font-family: 'Lato', sans-serif;
+}
+.container{
+    max-width: 400px;
+    width:350px;
+    margin: 20px auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+h1{
+    letter-spacing: 1px;
+}
+h2{
+    text-transform: uppercase;
+    margin:0px;
+    letter-spacing: 1px;
+    color: black;  
+    font-size: 1rem;
+}
+h3{
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    margin-top: 40px;
+    margin-left:0;
+    margin-right: 20px;
+    font-size: medium;
+}
+h4{
+    text-transform: uppercase;
+    margin:0px;
+    letter-spacing: 1px;
+    color: black;
+}
+.inc-exp-container{
+    background-color: white;
+    display:flex;
+    padding:20px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: var(--box-shadow);
+} 
+
+
+.inc-exp-container > div {
+    flex:1;
+    text-align: center;
+}
+.inc-exp-container >div:first-of-type{
+    border-right: 1px solid #dedede;
+}
+.minus{
+    color: black;
+    font-size: medium;
+    font-weight: 600;
+
+}
+.money-plus{
+    color: #2ecc71;
+    font-weight: 600;
+    font-size: 2;
+    margin:5px;
+}
+.money-minus{
+    color:#c0392b;
+    font-weight: 600;
+    font-size: 2;
+    margin:5px;
+
+}
+
+label{
+    display:inline-block;
+    margin:10px 0px;
+    font-size: 1rem;
+}
+input[type="text"],input[type="number"],select{
+    width:100%;
+    padding:10px;
+    border:1px solid #dedede;
+    border-radius: 2px;
+    font-size: 16px;
+    display: block;
+    color: black;
+    font-weight: 600;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+button{
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+.btn{
+    cursor: pointer;
+    background-color:#99582a;
+    margin: 10px 0 30px;
+    border: none;
+    color: white;
+    width: 100%;
+    padding:10px;
+    font-size: 16px;
+    box-shadow: var(--box-shadow);
+}
+.list{
+    list-style-type: none;
+    padding-left: 20px;
+    margin-bottom: 40px;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+
+.list li{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px;
+    box-shadow: var(--box-shadow);
+    position: relative;
+    margin:8px 0px;
+    color: black;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.list li.plus{
+    border-right: 5px solid #2ecc71;
+    background: #e6ffed;
+    color: #2ecc71;
+}
+.list li.minus{
+    border-right: 5px solid #c0392b;
+    background: #ffe6e6;
+    color: #c0392b;
+}   
+.delete-btn{
+    cursor: pointer;
+    background-color:#e74c3c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding:5px 10px;
+    box-shadow: var(--box-shadow);
+    position: absolute;
+    top:50%;    
+    transform: translate(-100%,-50%);
+    left:0;
+    opacity: 0;
+}
+.list li:hover .delete-btn{
+    opacity: 1;
+}
+#clear-all-btn{
+    cursor: pointer;
+    background-color:#e74c3c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding:5px 10px;
+    box-shadow: var(--box-shadow);
+    background-color: #99582a;
+}
+.history{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .container {
+    padding: 10px;
+    max-width: 98vw;
+  }
+  h2, h3 {
+    font-size: 1.2rem;
+  }
+  #list li {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+  input, button {
+    font-size: 0.95rem;
+    padding: 8px;
+  }
+}
+
+.container,
+.list li,
+input[type="text"],
+input[type="number"],
+.inc-exp-container,
+.form-control,
+#clear-all-btn,
+.btn {
+  color: black;
+}
+
+/* For headings inside .container, you can keep them black for contrast */
+.container h1,
+.container h2,
+.container h3,
+.container h4 {
+  color: black;
+}
